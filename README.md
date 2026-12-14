@@ -343,6 +343,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Magnific](https://www.magnific.com/) - AI-powered design tools including image generation, background removal, and creative templates.
 - [FigureLabs](https://www.figurelabs.ai/) - An AI tool for generating publication-ready scientific figures in vector format from text descriptions or sketches.
 
+- [Klarviz](https://klarviz.app/) - AI visualization tool for home design: upload a photo of your garden, kitchen or any space, describe your vision, and get a professional before/after rendering in seconds.
 ### Graphic design
 
 - [Brandmark](https://brandmark.io/) - AI-based logo design tool.
